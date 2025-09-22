@@ -19,7 +19,7 @@ const Page: React.FC = () => {
           <section className="max-w-5xl mx-auto text-center space-y-6">
             <h1 className="text-5xl font-extrabold text-teal-600">Abdul Rehman's Portfolio</h1>
             <p className="text-lg text-gray-700">Teal theme, modern and minimalistic.</p>
-            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Teal workspace" className="mx-auto rounded-2xl shadow-2xl w-full max-w-3xl"/>
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Teal workspace" className="mx-auto rounded-2xl shadow-2xl w-128 max-w-3xl"/>
           </section>
         )}
         {activePage === "about" && (
